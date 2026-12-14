@@ -14,7 +14,7 @@
 - 🔭 Currently working on **Care** (mobile app + backend) and a **Formula 1 data visualization** project
 - 🌱 Learning more about data analysis, system design and scalable APIs
 - 🤝 Open to collaborating on open-source and freelance projects
-- 📫 Reach me at: **your.email@example.com**
+- 📫 Reach me at: **naashitali90@gmail.com**
 
 ---
 
